@@ -1,5 +1,3 @@
-# Getting Started
-
 For the FreeTube Rewrite, FreeTube uses the following tech stack:
 
 - HTML
