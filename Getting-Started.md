@@ -19,7 +19,7 @@ To install the new FreeTube and get started with development:
 
 Clone the repo:
 
-```git clone therepo.git```
+```git clone https://github.com/FreeTubeApp/FreeTube-Vue.git```
 
 Install dependencies:
 
